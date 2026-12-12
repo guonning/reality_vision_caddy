@@ -50,7 +50,7 @@
 ## 快速开始
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/SunMoonWithYou/reality_vision_caddy/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/guonning/reality_vision_caddy/main/install.sh)
 ```
 
 ---
