@@ -176,9 +176,9 @@ fi
 
 # IP 模式下内置候选伪装目标（真实大型网站，支持 TLS1.3）
 BUILTIN_DESTS=(
-  "www.amazon.com"
-  "www.ebay.com"
-  "www.paypal.com"
+  "simnfe.com"
+  "www.fanuc.co.jp"
+  "girls.sofy.com.tw"
   "aws.amazon.com"
   "www.apple.com"
   "dl.google.com"
